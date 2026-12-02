@@ -1,0 +1,10 @@
+public class VolumeTorus{
+    public static void main(String[] args)}
+    double distance, radius of the tube
+    distance = 2.14;
+    radius of the tube = 3.24;
+    double a = 3.1416*3.1416
+    double b = r*radius
+    double c = 2*a*R*b
+    MajorRadius = distance*radius of the tube;
+    System.out.println("MajorRadius: "+ area + "cm");
